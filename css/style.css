@@ -1,0 +1,390 @@
+/* Màu sắc và font đã điều chỉnh theo mẫu Image 2 */
+:root {
+    --celadon-green-dark: #357C42; /* Xanh rêu đậm hơn cho tiêu đề section */
+    --celadon-green-medium: #678B37; /* Xanh rêu trung bình cho background phần 3 và nền form */
+    --celadon-light-bg: #DCE085; /* Xanh vàng nhạt cho background footer cuối */
+    --hotline-green: #49A333; /* Xanh lá cây cho Hotline box */
+    --btn-register-yellow: #DDDD30; /* Vàng chanh cho nút đăng ký */
+    --white: #ffffff;
+    --black: #000000;
+    --text-color-dark: #333333;
+    --text-color-light: #666666;
+    --form-input-border-color: #C0C0C0; 
+    --form-slogan-color: #F8F8F8; 
+}
+
+/* Cài đặt lại CSS cơ bản (Reset) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color-dark);
+    background-color: var(--white);
+    font-size: 16px; 
+}
+
+.container {
+    max-width: 1100px; 
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* PHẦN 1: HEADER */
+.header-section {
+    position: relative;
+    width: 100%;
+    height: 680px; /* Chiều cao cố định */
+}
+
+.header-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.header-content {
+    position: relative; 
+    height: 100%;
+    padding-top: 25px; 
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.logo {
+    width: 220px; 
+}
+
+.brand-text {
+    color: var(--white);
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.hotline-box {
+    background-color: var(--hotline-green); 
+    color: var(--white);
+    padding: 8px 18px;
+    border-radius: 5px; 
+    font-weight: 700;
+    font-size: 1.2em;
+    line-height: 1.2;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Form đăng ký ở Header */
+.register-form-box {
+    /* Các thuộc tính cũ giữ nguyên */
+    background-color: var(--celadon-green-medium);
+    width: 380px; 
+    padding: 25px 35px; 
+    margin-top: 100px; 
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    align-self: flex-start;
+}
+
+.register-form-box h2 {
+    font-size: 1.5em;
+    color: var(--white); 
+    margin-bottom: 5px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.register-form-box .slogan {
+    text-align: center;
+    color: var(--form-slogan-color); 
+    font-weight: 400;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    line-height: 1.3;
+}
+
+.register-form-box form input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border: 1px solid var(--form-input-border-color); 
+    border-radius: 3px;
+    font-size: 1em;
+    background-color: rgba(255, 255, 255, 0.9); 
+    color: var(--text-color-dark);
+}
+
+.btn-register {
+    display: block; 
+    margin: 0 auto; 
+
+    width: 150px; 
+    
+    padding: 10px;
+    background-color: var(--btn-register-yellow); 
+    color: var(--celadon-green-dark); 
+    border: none;
+    border-radius: 3px;
+    font-size: 1em;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+
+
+
+/* PHẦN 2: THÔNG TIN DỰ ÁN */
+.project-info {
+    padding: 60px 0;
+    background-color: var(--white);
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.section-title {
+    font-size: 1.1em;
+    color: var(--celadon-green-dark); 
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* Căn chỉnh tiêu đề */
+.title-center {
+    text-align: center;
+}
+
+.title-center {
+    text-align: center;
+}
+
+/* Bố cục cho Tổng thể (Ảnh trái rộng hơn, Text phải) */
+.total-view .content-row {
+    display: flex;
+    gap: 20px; 
+    align-items: flex-start;
+    flex-direction: row; 
+}
+
+.total-view .map-image {
+    width: 60%; /* Tăng nhẹ kích thước ảnh */
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.total-view .text-content {
+    flex-grow: 1;
+}
+
+/* Bố cục cho Nét đẹp (Text trái, Ảnh phải hẹp hơn) */
+.project-beauty .content-row {
+    display: flex;
+    gap: 20px; 
+    align-items: flex-start;
+    flex-direction: row; 
+}
+
+.project-beauty .text-content {
+    flex-grow: 1;
+    text-align: justify; 
+    padding-top: 0px;
+}
+
+.project-beauty .info-image {
+    width: 40%; /* Giảm kích thước ảnh */
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-block p {
+    font-size: 1em;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+/* PHẦN 3: KẾT NỐI VÀ VỊ TRÍ */
+.location-connection {
+    background-color: var(--celadon-green-medium); 
+    padding: 50px 0; 
+}
+
+.connection-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: var(--white);
+}
+
+.text-side {
+    flex: 2; 
+    padding-right: 20px;
+}
+
+.text-side h3 {
+    font-size: 1.8em;
+    color: var(--white);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.text-side p {
+    font-size: 1em;
+    text-align: justify;
+    line-height: 1.7;
+}
+
+.image-side {
+    flex: 1; 
+    max-width: 350px;
+}
+
+.image-side img {
+    border: 3px solid var(--white);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* PHẦN 4: FOOTER */
+.footer-register-section {
+    background-color: var(--celadon-light-bg); 
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-form-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-form-container h4 {
+    font-size: 1.1em;
+    color: var(--celadon-green-dark);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.footer-form {
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: center; 
+    gap: 15px; 
+    width: 100%; 
+    max-width: 600px; 
+}
+
+.footer-form input,
+.btn-register-footer {
+  /* Cho phép các ô input và nút tự động mở rộng để đều nhau */
+  flex-grow: 1; 
+
+  /* Chiều rộng cơ bản của các ô, có thể điều chỉnh nếu cần */
+  flex-basis: 0;
+
+  /* Giữ nguyên các thuộc tính kiểu dáng khác */
+  max-width: 300px;
+  padding: 10px 12px;
+  border: 1px solid var(--celadon-green-dark);
+  border-radius: 3px;
+  font-size: 1em;
+  background-color: var(--white);
+  color: var(--text-color-dark);
+}
+
+.btn-register-footer {
+  /* Đặt lại màu nền và màu chữ cho nút */
+  background-color: var(--celadon-green-dark);
+  color: var(--white);
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+
+/* MEDIA QUERIES (Responsive) */
+
+@media (max-width: 900px) {
+    /* Header */
+    .register-form-box {
+        align-self: center;
+        width: 85%;
+        max-width: 400px;
+    }
+    
+    /* Phần giữa: Chuyển tất cả về cột */
+    .total-view .content-row,
+    .project-beauty .content-row,
+    .connection-content {
+        flex-direction: column;
+    }
+    
+    /* Căn chỉnh tiêu đề và text khi mobile */
+    .section-title, .title-right, .title-left {
+        text-align: center;
+    }
+    
+    .total-view .map-image,
+    .project-beauty .info-image {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .total-view .map-image {
+        order: -1; 
+    }
+    
+    .image-side {
+        order: -1; 
+        max-width: 100%;
+    }
+
+    /* Footer */
+    .footer-form {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-form input, .btn-register-footer {
+        width: 100%;
+        max-width: 300px;
+    }
+}
