@@ -98,12 +98,12 @@ img {
 .register-form-box {
     /* Các thuộc tính cũ giữ nguyên */
     background-color: var(--celadon-green-medium);
-    width: 380px; 
-    padding: 25px 35px; 
-    margin-top: 100px; 
-    border-radius: 5px;
+    width: 350px; 
+    padding: 18px 28px; 
+    margin-top: 50px; 
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
     align-self: flex-start;
+    border: 10px solid #CED086;
 }
 
 .register-form-box h2 {
@@ -129,24 +129,20 @@ img {
     width: 100%;
     padding: 10px 12px;
     margin-bottom: 10px;
-    border: 1px solid var(--form-input-border-color); 
-    border-radius: 3px;
+    border: 1px solid var(--form-input-border-color);
     font-size: 1em;
-    background-color: rgba(255, 255, 255, 0.9); 
+    background-color: rgb(255, 252, 252); 
     color: var(--text-color-dark);
 }
 
 .btn-register {
     display: block; 
     margin: 0 auto; 
-
     width: 150px; 
-    
     padding: 10px;
-    background-color: var(--btn-register-yellow); 
-    color: var(--celadon-green-dark); 
+    background-color: #C5D301;
+    color: #fff; 
     border: none;
-    border-radius: 3px;
     font-size: 1em;
     font-weight: 700;
     cursor: pointer;
@@ -195,9 +191,11 @@ img {
 }
 
 .total-view .map-image {
-    width: 60%; /* Tăng nhẹ kích thước ảnh */
+    width: 40%; /* Tăng nhẹ kích thước ảnh */
     flex-shrink: 0;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 3px dashed #23C827;
+    border-radius: 15px;
 }
 
 .total-view .text-content {
@@ -222,6 +220,8 @@ img {
     width: 40%; /* Giảm kích thước ảnh */
     flex-shrink: 0;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 3px dashed #23C827;
+    border-radius: 15px;
 }
 
 .info-block p {
